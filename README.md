@@ -11,7 +11,7 @@ A hook that stops the scroll, a moment everyone recognises, and your product rig
 
 <br />
 
-### 1M+ views on one reel &nbsp;·&nbsp; 400K+ &nbsp;·&nbsp; 239K
+### 1M+ views on one reel &nbsp;·&nbsp; 450K+ &nbsp;·&nbsp; 350K
 
 <br />
 
